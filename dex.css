@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#8946cc,#b455b0);
+}
+
+.triangle-form{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.3);
+
+    text-decoration:none;
+    color:white;
+   
+    padding:35px;
+    transition:.4s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    padding: 20px;
+    justify-content: center;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px #00000033;
+    height: 90%;
+    width: 50%;
+    justify-self: center;
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+input[type="number"]{
+padding: 10px;
+border: none;
+border-radius: 5px;
+box-shadow: 0 10px 14px rgba(107, 29, 55, 0.2);
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(251, 127, 255);
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(234, 0, 255);
+}
+
+#result{
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.back-container{
+    display:flex;
+    justify-content:center;
+    margin-top:50px;
+    margin-bottom:30px;
+}
+
+.back-btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 180px;
+    height: 50px;
+
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+
+    background: rgba(255,255,255,.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
+
+    transition: .3s;
+}
+.back-btn:hover{
+
+transform:translateY(-5px);
+box-shadow:0 18px 35px rgba(0,0,0,.25);
+background:rgba(255,255,255,.25);
+
+}
